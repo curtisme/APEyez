@@ -1,0 +1,10 @@
+{
+  "name": "apeyez",
+  "version": "0.1.0",
+  "description": "Lightweight local HTTP client with a retro terminal Light DOM UI",
+  "type": "module",
+  "scripts": {
+    "start": "node server/index.js",
+    "test": "node --test"
+  }
+}
