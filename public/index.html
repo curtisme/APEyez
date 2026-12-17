@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>APEyez // Terminal HTTP Client</title>
+    <link rel="stylesheet" href="/styles/terminal.css" />
+  </head>
+  <body>
+    <div class="app-shell">
+      <env-bar id="env-bar"></env-bar>
+
+      <main class="app-workspace">
+        <collection-sidebar id="collection-sidebar"></collection-sidebar>
+
+        <section class="app-main" aria-label="HTTP Request Builder and Response Viewer">
+          <request-bar id="request-bar"></request-bar>
+
+          <div class="split-panes">
+            <div class="split-pane split-pane--left">
+              <request-editor id="request-editor"></request-editor>
+            </div>
+            <div class="split-pane">
+              <response-viewer id="response-viewer"></response-viewer>
+            </div>
+          </div>
+        </section>
+      </main>
+
+      <footer class="app-statusbar">
+        <span data-role="status-message" aria-live="polite">Ready</span>
+        <div class="shortcut-hints" aria-label="Keyboard shortcuts">
+          <span><kbd>Ctrl/Cmd+Enter</kbd> Send</span>
+          <span><kbd>Ctrl/Cmd+S</kbd> Save</span>
+          <span><kbd>Ctrl/Cmd+K</kbd> or <kbd>/</kbd> Filter</span>
+          <span><kbd>Esc</kbd> Dismiss</span>
+        </div>
+      </footer>
+    </div>
+
+    <div class="modal-backdrop" data-role="save-modal" hidden>
+      <div
+        class="modal-dialog"
+        role="dialog"
+        aria-modal="true"
+        aria-labelledby="save-modal-title"
+      >
+        <h2 class="modal-title" id="save-modal-title">Save Request</h2>
+
+        <div class="modal-field">
+          <label for="save-request-name">Request Name</label>
+          <input
+            id="save-request-name"
+            type="text"
+            data-role="save-request-name"
+            placeholder="Get Users"
+          />
+        </div>
+
+        <div class="modal-field">
+          <label for="save-collection-select">Collection</label>
+          <select id="save-collection-select" data-role="save-collection-select"></select>
+        </div>
+
+        <div class="modal-field" data-role="save-new-col-wrap">
+          <label for="save-new-collection-name">New Collection Name</label>
+          <input
+            id="save-new-collection-name"
+            type="text"
+            data-role="save-new-collection-name"
+            placeholder="Default"
+          />
+        </div>
+
+        <div class="modal-actions">
+          <button type="button" data-role="save-modal-cancel">Cancel</button>
+          <button type="button" class="btn-accent" data-role="save-modal-confirm">Save</button>
+        </div>
+      </div>
+    </div>
+
+    <script type="module" src="/app.js"></script>
+  </body>
+</html>

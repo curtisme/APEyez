@@ -1,0 +1,23 @@
+[
+  {
+    "id": "48ce3787-a332-4ae1-a7c8-e1293a86bc1c",
+    "timestamp": "2026-12-17T11:52:34.513Z",
+    "method": "OPTIONS",
+    "url": "http://127.0.0.1:3000",
+    "resolvedUrl": "http://127.0.0.1:3000",
+    "status": 405,
+    "statusText": "Method Not Allowed",
+    "durationMs": 2.97,
+    "sizeBytes": 18,
+    "snapshot": {
+      "method": "OPTIONS",
+      "url": "http://127.0.0.1:3000",
+      "params": [],
+      "headers": [],
+      "bodyMode": "none",
+      "body": "",
+      "ignoreUntrustedCerts": false,
+      "environment": ""
+    }
+  }
+]
